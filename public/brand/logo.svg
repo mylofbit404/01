@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 64" width="256" height="64" role="img" aria-label="Rizal Hakim">
+  <rect x="4" y="12" width="40" height="40" rx="9" fill="#1f3a4d"/>
+  <path d="M10 32h28" stroke="#f6f7f8" stroke-width="3" stroke-linecap="round"/>
+  <path d="M10 32l4-4 4 4-4 4z" fill="#e07a4f"/>
+  <path d="M34 32l4-4 4 4-4 4z" fill="#e07a4f"/>
+  <text x="56" y="40" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="700" fill="currentColor">Rizal Hakim</text>
+  <text x="56" y="58" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" fill="#4a525b">Ship welder</text>
+</svg>

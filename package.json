@@ -1,0 +1,31 @@
+{
+  "name": "ship-welder-portfolio",
+  "version": "1.1.9",
+  "private": true,
+  "description": "Personal portfolio website for a ship welder. Static, lightweight, SEO and GEO optimized, bilingual English and Indonesian, light and dark themes, replaceable media, portable, works on Vercel free tier or any static server or machine.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "audit": "npm audit",
+    "clean": "node scripts/clean.mjs",
+    "predev": "node scripts/ensure-install.mjs",
+    "prebuild": "node scripts/ensure-install.mjs",
+    "pretest": "node scripts/ensure-install.mjs",
+    "test": "npm run build && npm audit"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.3",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,44 @@
+# Rizal Hakim (personal portfolio)
+
+> Personal portfolio website for a ship welder. Personal ship-welder portfolio. Bilingual English and Indonesian. Static, replaceable media, no tracking by default.
+
+## Identity
+- Type: personal portfolio (single ship welder), 
+- Role: ship welder
+- Languages: English (en), Indonesian (id)
+- Personal portfolio of Rizal Hakim, ship welder; no invented certifications, stats, reviews, or shipyard names; replaceable media
+
+## Pages (each in /en and /id)
+- / : home
+- /about : personal profile
+- /services : ship and structural welding, shipyard repair, maintenance, safety and quality
+- /portfolio : sample welding work, replaceable media, 
+- /certifications : real certifications only; empty by default
+- /faq : product-specific questions
+- /contact : personal contact, email and phone, no backend
+- /privacy : privacy
+- /terms : terms
+- /accessibility : accessibility statement
+
+## Structured data
+- schema.org Person, WebSite, CreativeWork, BreadcrumbList, FAQPage
+
+## Media
+- Replaceable files in public/media; stable slots; no hardcoded media; sample media clearly marked; favicon + OG provided
+
+## Links
+- [Home](/en/): [Beranda](/id/)
+- [About](/en/about): [Tentang](/id/about)
+- [Services](/en/services): [Layanan](/id/services)
+- [Portfolio](/en/portfolio): [Portofolio](/id/portfolio)
+- [Certifications](/en/certifications): [Sertifikasi](/id/certifications)
+- [FAQ](/en/faq): [FAQ](/id/faq)
+- [Contact](/en/contact): [Kontak](/id/contact)
+- [Sitemap](/sitemap.xml)
+- [Robots](/robots.txt)
+
+## SEO and GEO
+- Canonical, hreflang en/id/x-default, sitemap.xml, robots.txt, OpenGraph + Twitter, JSON-LD, FAQPage, no em dash, no emojis,  claims
+
+## Removed
+- No Testimonials page. Personal ship-welder portfolio.   stats.
